@@ -36,7 +36,7 @@
     <tomee.version>10.3.0</tomee.version>
     <arquillian-weld-embedded.version>4.0.1.Final</arquillian-weld-embedded.version>
     <weld.version>6.0.4.Final</weld.version>
-    <wildfly.version>42.0.0.Final</wildfly.version>
+    <wildfly.version>42.0.1.Final</wildfly.version>
     <wildfly-arquillian.version>5.1.0.Final</wildfly-arquillian.version>
 
     <!-- plugin versions -->
