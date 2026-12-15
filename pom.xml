@@ -35,13 +35,13 @@
     <jakartaee.version>10.0.0</jakartaee.version>
     <tomee.version>10.3.0</tomee.version>
     <arquillian-weld-embedded.version>4.0.1.Final</arquillian-weld-embedded.version>
-    <weld.version>6.0.4.Final</weld.version>
+    <weld.version>6.0.5.Final</weld.version>
     <wildfly.version>42.0.1.Final</wildfly.version>
     <wildfly-arquillian.version>5.1.0.Final</wildfly-arquillian.version>
 
     <!-- plugin versions -->
     <maven-compiler.version>3.16.0</maven-compiler.version>
-    <maven-surefire.version>3.6.1</maven-surefire.version>
+    <maven-surefire.version>3.7.0</maven-surefire.version>
     <maven-jar.version>3.5.1</maven-jar.version>
     <maven-war.version>3.5.1</maven-war.version>
     <maven-resources.version>3.5.0</maven-resources.version>
@@ -53,7 +53,7 @@
     <maven-javadoc.version>3.12.0</maven-javadoc.version>
     <maven-gpg.version>3.2.8</maven-gpg.version>
     <central-publishing.version>0.12.0</central-publishing.version>
-    <versions-maven.version>2.25.3</versions-maven.version>
+    <versions-maven.version>2.26.0</versions-maven.version>
 
     <!-- code quality -->
     <errorprone.version>2.53.0</errorprone.version>
