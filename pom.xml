@@ -56,7 +56,7 @@
     <versions-maven.version>2.26.0</versions-maven.version>
 
     <!-- code quality -->
-    <errorprone.version>2.53.0</errorprone.version>
+    <errorprone.version>2.54.0</errorprone.version>
   </properties>
 
   <licenses>
